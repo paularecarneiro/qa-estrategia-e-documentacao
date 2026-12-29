@@ -4,6 +4,10 @@ Nem só de automação vive a qualidade. Este repositório mostra o lado estrat�
 
 Todos os exemplos usam um **e-commerce fictício** ("Loja Exemplo"), criado apenas para demonstração. Nenhum dado real de cliente é utilizado.
 
+## Sobre este projeto
+
+Com mais de 13 anos de QA, aprendi que o maior ganho não está em encontrar defeito no fim, mas em planejar bem no começo: priorizar por risco, rastrear o requisito até o reteste e registrar evidências que qualquer pessoa do time consiga reproduzir.
+
 ## Conteúdo
 
 | Documento | O que demonstra |
